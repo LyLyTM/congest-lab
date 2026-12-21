@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "congest-lab"
+version = "0.1.0"
+description = "Exact small-scale laboratory for universally optimal CONGEST broadcast (arXiv:2612.30928)"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["congest_lab"]
